@@ -1,0 +1,99 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+ font-family: Arial, Helvetica, sans-serif;
+
+}
+
+header{
+    background-color: #FCDB00;
+}
+.container{
+    width: 80%;
+   margin: 0px auto;
+   
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    align-items: center;
+
+}
+.nav-list{
+    display: flex;
+    gap: 70px;
+}
+.nav-list li{
+    list-style: none;
+    font-size: 20px;
+}
+.hero{
+    display: flex;
+    align-items: center;
+    padding: 70px 0px 60px;
+    justify-content: space-between;
+
+}
+.hero-text{
+    width: 444px;
+
+}
+.hero-text h2{
+    font-size: 36px;
+}
+.hero-text h3{
+    font-size: 20px;
+    margin: 36px 0px;
+}
+.info{
+    padding: 100px 0px;
+}
+.info p{
+    width: 65%;
+    margin: 37px 0px 25px;
+}
+.cards{
+   
+    display: flex;
+    justify-content: space-between;
+}
+.card{
+    width: 337px;
+    border: 2px solid rgb(16, 11, 16);
+    padding: 19px 22px 30px;
+    border-radius: 12px;
+    color: white;
+    margin: 50px 0px;
+   
+}
+.card-title{
+    display: flex;
+    gap: 35px;
+    align-items: center;
+    margin-bottom: 15px;
+}
+.card-name{
+    font-size: 24px;
+    font-weight: bold;
+}
+.card-seo{
+    background-color: #404040;
+   
+}
+.card-responsive{
+    background-color: #F74C55;
+}
+.card-cloud{
+    background-color: #2D5F3B;
+}
+footer{
+    background-color: #404040;
+    color: white;
+    padding: 100px 0px;
+    text-align: center;
+    
+}

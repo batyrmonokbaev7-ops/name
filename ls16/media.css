@@ -1,0 +1,47 @@
+@media screen and (max-width:900px){
+    nav{
+        display: block;
+    }
+    .nav-list{
+        display: block;
+    }
+    .hero-img{
+        width: 30%;
+    }
+    .hero-img img{
+        width: 100%;
+    }
+     
+    .cards{
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        
+    }
+    .card{
+        width: 90%;
+    }
+
+}
+@media screen and (max-width:603px){
+    .hero-img{
+        display: none;
+    }
+    .info p{
+        width: 100%;
+    }
+    .{
+        padding: 50px 0 30px;
+    }
+}
+@media screen and (max-width:473px){
+    .card-name{
+        font-size: 18px;
+    }
+    .card{
+        width: 100%;
+    }
+    .footer p{
+        width: 80%;
+    }
+}
